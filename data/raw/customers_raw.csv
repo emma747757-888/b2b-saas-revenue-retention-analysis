@@ -1,0 +1,506 @@
+customer_id,company_name,industry,country,company_size,acquisition_date,acquisition_channel
+1,Company 001,Technology,Ireland,51-200,2025-05-16,Referral
+2,Company 002,Retail,United Kingdom,500+,2024-06-27,Events
+3,Company 003,Logistics,Ireland,1-10,2024-07-10,Referral
+4,Company 004,Finance,Ireland,500+,2025-02-11,Outbound Sales
+5,Company 005,Logistics,France,201-500,2025-07-23,Website
+6,Company 006,Retail,Italy,51-200,2025-07-23,Referral
+7,Company 007,,Spain,1-10,2024-07-08,LinkedIn
+8,Company 008,Technology,Spain,51-200,2025-06-25,Website
+9,Company 009,Professional Services,United Kingdom,201-500,2024-06-10,Events
+10,Company 010,Education,Spain,500+,2025-01-28,Outbound Sales
+11,Company 011,Technology,Ireland,11-50,2025-08-15,Website
+12,Company 012,Finance,United Kingdom,201-500,2025-07-23,LinkedIn
+13,Company 013,Manufacturing,Germany,51-200,2025-12-28,Referral
+14,Company 014,Education,United Kingdom,500+,2024-12-16,Events
+15,Company 015,Finance,Germany,201-500,2026-02-16,Partner
+16,Company 016,Finance,Spain,1-10,2025-04-14,Website
+17,Company 017,Manufacturing,Italy,51-200,2024-05-15,Referral
+18,Company 018,Manufacturing,France,201-500,2026-03-21,Outbound Sales
+19,Company 019,Professional Services,Germany,51-200,2024-10-12,Referral
+20,Company 020,Education,Italy,500+,2026-03-28,Partner
+21,Company 021,Finance,Germany,500+,2026-10-07,Website
+22,Company 022,Healthcare,United Kingdom,11-50,2024-11-23,Outbound Sales
+23,Company 023,Logistics,United Kingdom,201-500,2026-02-20,Events
+24,Company 024,Professional Services,Netherlands,500+,2024-01-24,Outbound Sales
+25,Company 025,Technology,Netherlands,51-200,2024-08-16,Partner
+26,Company 026,Logistics,Germany,201-500,2024-01-07,Outbound Sales
+27,Company 027,Education,Germany,500+,2024-08-05,Outbound Sales
+28,Company 028,Education,France,11-50,2026-02-04,Referral
+29,Company 029,Healthcare,Spain,201-500,2024-02-09,Website
+30,Company 030,Manufacturing,Netherlands,11-50,2024-04-28,Referral
+31,Company 031,Technology,United Kingdom,201-500,2024-05-21,Events
+32,Company 032,Retail,Germany,201-500,2024-12-04,Partner
+33,Company 033,Logistics,France,500+,2025-02-15,
+34,Company 034,Education,Italy,51-200,2026-06-16,Events
+35,Company 035,Professional Services,United Kingdom,11-50,2025-04-05,Website
+36,Company 036,Manufacturing,Ireland,500+,2025-04-16,Events
+37,Company 037,Finance,Ireland,1-10,2024-04-30,Referral
+38,Company 038,Technology,Ireland,51-200,2024-05-25,Events
+39,Company 039,Finance,Netherlands,201-500,2025-03-14,Events
+40,Company 040,Retail,ireland,11-50,2026-08-26,LinkedIn
+41,Company 041,Finance,United Kingdom,1-10,2026-06-01,Partner
+42,Company 042,Logistics,Italy,201-500,2024-04-20,Outbound Sales
+43,Company 043,Technology,Ireland,201-500,2025-11-25,Website
+44,Company 044,,France,11-50,2026-07-07,Referral
+45,Company 045,Logistics,Germany,51-200,2026-08-05,Referral
+46,Company 046,Technology,Sweden,500+,2024-07-19,Website
+47,Company 047,Healthcare,United Kingdom,11-50,2024-12-06,LinkedIn
+48,Company 048,,Sweden,11-50,2026-04-01,Website
+49,Company 049,Retail,Italy,1-10,2026-03-10,Partner
+50,Company 050,Professional Services,Netherlands,201-500,2026-09-23,Referral
+51,Company 051,Finance,Netherlands,11-50,2024-04-29,Events
+52,Company 052,Healthcare,Spain,1-10,2024-04-12,Events
+53,Company 053,Professional Services,Germany,1-10,2026-11-06,Website
+54,Company 054,Retail,United Kingdom,500+,2024-05-19,Outbound Sales
+55,Company 055,Finance,Italy,1-10,2025-05-19,Events
+56,Company 056,Healthcare,United Kingdom,201-500,2025-10-09,Partner
+57,Company 057,Finance,Spain,11-50,2025-06-27,LinkedIn
+58,Company 058,Retail,Netherlands,201-500,2025-10-09,Website
+59,Company 059,Healthcare,Sweden,500+,2024-07-23,Website
+60,Company 060,Finance,Netherlands,11-50,2025-12-15,Website
+61,Company 061,Finance,Spain,51-200,2024-11-19,LinkedIn
+62,Company 062,Education,Ireland,500+,2025-09-05,Outbound Sales
+63,Company 063,Technology,Germany,51-200,2024-08-24,Website
+64,Company 064,Retail,Netherlands,51-200,2025-03-07,Outbound Sales
+65,Company 065,Manufacturing,France,51-200,2026-11-01,LinkedIn
+66,Company 066,Education,Ireland,1-10,2026-05-17,Partner
+67,Company 067,Healthcare,Ireland,51-200,2024-09-24,Outbound Sales
+68,Company 068,Education,Germany,201-500,2026-05-25,Events
+69,Company 069,Healthcare,United Kingdom,1-10,2024-11-01,Events
+70,Company 070,Healthcare,Spain,500+,2024-10-30,LinkedIn
+71,Company 071,Retail,Ireland,51-200,2026-01-16,Website
+72,Company 072,Manufacturing,France,,2024-07-29,Partner
+73,Company 073,Logistics,Germany,11-50,2024-11-28,Referral
+74,Company 074,Logistics,Ireland,11-50,2025-11-11,LinkedIn
+75,Company 075,Finance,Netherlands,11-50,2024-08-09,
+76,Company 076,Healthcare,Sweden,11-50,2025-02-12,LinkedIn
+77,Company 077,Manufacturing,Netherlands,11-50,2025-04-01,Website
+78,Company 078,Finance,Italy,51-200,2025-07-24,Website
+79,Company 079,Education,Spain,500+,2026-03-29,Outbound Sales
+80,Company 080,Manufacturing,Ireland,1-10,2025-06-18,Referral
+81,Company 081,Education,Ireland,1-10,2026-06-08,Partner
+82,Company 082,Manufacturing,Italy,500+,2026-11-13,Website
+83,Company 083,Logistics,France,51-200,2024-03-31,Outbound Sales
+84,Company 084,Logistics,Ireland,500+,2025-02-07,Partner
+85,Company 085,Logistics,United Kingdom,51-200,2025-10-04,Outbound Sales
+86,Company 086,Technology,Netherlands,500+,2025-09-25,
+87,Company 087,Logistics,Spain,,2025-08-28,Events
+88,Company 088,Retail,France,201-500,2026-02-15,Outbound Sales
+89,Company 089,Retail,Netherlands,201-500,2024-01-01,Partner
+90,Company 090,Education,France,201-500,2025-10-21,LinkedIn
+91,Company 091,Professional Services,Sweden,11-50,2026-11-12,LinkedIn
+92,Company 092,Retail,United Kingdom,51-200,2026-11-21,Outbound Sales
+93,Company 093,Manufacturing,United Kingdom,11-50,2025-09-27,Referral
+94,Company 094,Finance,Germany,1-10,2024-04-04,Referral
+95,Company 095,Professional Services,United Kingdom,201-500,2026-04-28,Outbound Sales
+96,Company 096,Finance,Italy,201-500,2026-03-29,Referral
+97,Company 097,Retail,Ireland,1-10,2026-05-20,Referral
+98,Company 098,Retail,Sweden,1-10,2025-05-25,Website
+99,Company 099,Professional Services,Germany,201-500,2025-10-11,LinkedIn
+100,Company 100,Logistics,Sweden,11-50,2026-08-30,LinkedIn
+101,Company 101,Education,France,51-200,2026-09-19,Outbound Sales
+102,Company 102,Finance,Netherlands,201-500,2024-06-07,Outbound Sales
+103,Company 103,Education,France,51-200,2025-11-18,Partner
+104,Company 104,Technology,Germany,11-50,2025-04-18,LinkedIn
+105,Company 105,Retail,France,1-10,2026-04-29,LinkedIn
+106,Company 106,Manufacturing,Sweden,201-500,2024-05-07,Referral
+107,Company 107,Logistics,Italy,500+,2024-02-10,Events
+108,Company 108,Logistics,Sweden,1-10,2025-12-21,Partner
+109,Company 109,Logistics,Italy,500+,2025-03-27,LinkedIn
+110,Company 110,Finance,Netherlands,201-500,2026-09-21,Website
+111,Company 111,Logistics,Spain,201-500,2024-12-04,LinkedIn
+112,Company 112,Retail,Ireland,201-500,2024-02-25,Website
+113,Company 113,Logistics,Germany,201-500,2025-01-07,Website
+114,Company 114,Education,Italy,51-200,2025-03-09,LinkedIn
+115,Company 115,Manufacturing,Spain,201-500,2025-07-23,LinkedIn
+116,Company 116,Education,United Kingdom,201-500,2024-02-09,Outbound Sales
+117,Company 117,Healthcare,Spain,11-50,2024-05-20,Outbound Sales
+118,Company 118,Healthcare,Ireland,11-50,2025-02-12,Website
+119,Company 119,Retail,France,11-50,2026-08-27,Outbound Sales
+120,Company 120,Technology,France,201-500,2025-06-08,Partner
+121,Company 121,Retail,United Kingdom,11-50,2025-09-29,Website
+122,Company 122,Healthcare,Netherlands,500+,2026-02-07,LinkedIn
+123,Company 123,Finance,United Kingdom,500+,2025-05-12,Website
+124,Company 124,Education,United Kingdom,500+,2024-03-25,Partner
+125,Company 125,Logistics,Spain,,2026-11-02,Outbound Sales
+126,Company 126,Manufacturing,Ireland,201-500,2026-09-30,Website
+127,Company 127,Logistics,IRELAND,201-500,2024-11-09,LinkedIn
+128,Company 128,Retail,Netherlands,500+,2026-09-17,LinkedIn
+129,Company 129,Logistics,ireland,51-200,2025-05-17,Website
+130,Company 130,Education,Sweden,11-50,2026-08-09,Events
+131,Company 131,Logistics,Spain,1-10,2026-10-09,Partner
+132,Company 132,Retail,Sweden,11-50,2025-12-27,Partner
+133,Company 133,Manufacturing,Netherlands,500+,2025-07-19,Events
+134,Company 134,Healthcare,France,1-10,2025-05-09,Outbound Sales
+135,Company 135,Logistics,Sweden,500+,2025-05-07,Outbound Sales
+136,Company 136,Professional Services,Sweden,201-500,2024-02-05,Website
+137,Company 137,Education,France,201-500,2025-05-13,Partner
+138,Company 138,Manufacturing,Sweden,,2025-12-05,
+139,Company 139,Manufacturing,Spain,201-500,2025-07-08,Partner
+140,Company 140,Education,France,1-10,2025-01-29,Partner
+141,Company 141,Technology,Germany,11-50,2025-03-19,Outbound Sales
+142,Company 142,Professional Services,Netherlands,500+,2025-08-02,
+143,Company 143,Finance,Netherlands,11-50,2026-01-09,Referral
+144,Company 144,Education,Ireland,500+,2024-09-16,Partner
+145,Company 145,Healthcare,Ireland,500+,2025-08-21,Outbound Sales
+146,Company 146,Retail,Sweden,1-10,2024-01-26,Events
+147,Company 147,Education,Sweden,201-500,2026-06-21,Partner
+148,Company 148,Retail,Ireland,51-200,2026-09-05,Website
+149,Company 149,Technology,Italy,201-500,2024-05-31,Events
+150,Company 150,,Germany,11-50,2025-09-14,Website
+151,Company 151,Finance,United Kingdom,500+,2026-05-02,Events
+152,Company 152,Finance,Italy,201-500,2026-06-25,Partner
+153,Company 153,Logistics,Netherlands,500+,2024-05-03,Events
+154,Company 154,Technology,France,11-50,2025-06-25,
+155,Company 155,Technology,Germany,11-50,2024-12-21,
+156,Company 156,Technology,Germany,1-10,2026-04-16,LinkedIn
+157,Company 157,Professional Services,Netherlands,1-10,2025-04-19,Partner
+158,Company 158,Education,Sweden,1-10,2025-04-23,Partner
+159,Company 159,Finance,Italy,1-10,2025-04-05,Outbound Sales
+160,Company 160,Retail,Netherlands,11-50,2024-05-26,Website
+161,Company 161,Retail,Netherlands,500+,2025-08-14,LinkedIn
+162,Company 162,Technology,Sweden,51-200,2026-04-04,Partner
+163,Company 163,Professional Services,Sweden,1-10,2024-03-22,LinkedIn
+164,Company 164,Manufacturing,Netherlands,1-10,2024-07-06,Referral
+165,Company 165,Healthcare,Netherlands,500+,2024-03-23,Referral
+166,Company 166,Professional Services,Sweden,51-200,2025-01-06,Events
+167,Company 167,,Sweden,1-10,2026-08-20,Partner
+168,Company 168,Logistics,Spain,51-200,2024-08-02,Referral
+169,Company 169,Manufacturing,Italy,201-500,2025-08-13,Outbound Sales
+170,Company 170,Logistics,Ireland,201-500,2024-06-29,Partner
+171,Company 171,Education,Spain,1-10,2026-04-07,Events
+172,Company 172,Healthcare,Sweden,201-500,2024-04-21,Referral
+173,Company 173,Manufacturing,Sweden,201-500,2024-04-15,Referral
+174,Company 174,Education,Germany,51-200,2026-06-16,Outbound Sales
+175,Company 175,Professional Services,United Kingdom,1-10,2025-05-05,Outbound Sales
+176,Company 176,Retail,Netherlands,500+,2024-01-29,Events
+177,Company 177,Logistics,United Kingdom,11-50,2024-08-20,LinkedIn
+178,Company 178,Technology,Germany,201-500,2025-08-20,Events
+179,Company 179,Education,Italy,201-500,2026-08-25,Referral
+180,Company 180,Professional Services,Germany,201-500,2025-01-25,Events
+181,Company 181,Retail,United Kingdom,51-200,2026-04-29,Partner
+182,Company 182,Education,Ireland,51-200,2025-09-03,Events
+183,Company 183,Professional Services,Germany,201-500,2026-09-18,Partner
+184,Company 184,Manufacturing,Italy,201-500,2025-10-21,Referral
+185,Company 185,Finance,IRELAND,11-50,2026-04-21,Website
+186,Company 186,Manufacturing,Sweden,201-500,2026-03-01,Outbound Sales
+187,Company 187,Retail,Sweden,1-10,2024-09-15,Events
+188,Company 188,Manufacturing,United Kingdom,201-500,2024-07-23,Events
+189,Company 189,Professional Services,Ireland,11-50,2026-04-19,Outbound Sales
+190,Company 190,Retail,United Kingdom,201-500,2025-06-26,Partner
+191,Company 191,Logistics,United Kingdom,51-200,2026-02-17,Partner
+192,Company 192,Professional Services,Ireland,500+,2024-05-20,Referral
+193,Company 193,Education,France,1-10,2026-06-07,Website
+194,Company 194,Technology,Sweden,11-50,2025-09-05,Website
+195,Company 195,Healthcare,Spain,,2025-08-23,Partner
+196,Company 196,Manufacturing,Italy,11-50,2025-05-15,Events
+197,Company 197,Logistics,Germany,11-50,2024-12-24,Website
+198,Company 198,,France,201-500,2024-10-20,Referral
+199,Company 199,,Netherlands,201-500,2025-06-06,Outbound Sales
+200,Company 200,Healthcare,Sweden,51-200,2024-11-19,Website
+201,Company 201,Professional Services,Spain,500+,2025-09-04,Outbound Sales
+202,Company 202,Logistics,Netherlands,201-500,2025-09-10,Referral
+203,Company 203,Logistics,Sweden,1-10,2025-04-30,LinkedIn
+204,Company 204,Manufacturing,Netherlands,51-200,2024-02-14,Outbound Sales
+205,Company 205,Logistics,Netherlands,1-10,2024-04-10,Events
+206,Company 206,Professional Services,Netherlands,11-50,2025-12-22,Referral
+207,Company 207,Finance,Netherlands,11-50,2024-07-17,Outbound Sales
+208,Company 208,Healthcare,Netherlands,201-500,2024-03-09,Events
+209,Company 209,Manufacturing,Germany,1-10,2025-08-27,Partner
+210,Company 210,Logistics,Germany,11-50,2024-09-27,Events
+211,Company 211,Manufacturing,Netherlands,11-50,2025-06-10,LinkedIn
+212,Company 212,,Spain,1-10,2026-08-17,Website
+213,Company 213,Retail,France,201-500,2026-01-19,Website
+214,Company 214,Logistics,Ireland,51-200,2024-09-10,LinkedIn
+215,Company 215,Manufacturing,Netherlands,500+,2026-02-19,Outbound Sales
+216,Company 216,Manufacturing,United Kingdom,11-50,2026-08-23,
+217,Company 217,Manufacturing,France,1-10,2026-08-08,Outbound Sales
+218,Company 218,Education,Italy,1-10,2024-10-13,Website
+219,Company 219,Healthcare,Netherlands,201-500,2024-08-25,Website
+220,Company 220,Finance,Germany,201-500,2026-07-18,Partner
+221,Company 221,Logistics,Germany,201-500,2024-07-21,LinkedIn
+222,Company 222,Logistics,Netherlands,1-10,2026-01-28,Referral
+223,Company 223,Professional Services,Sweden,11-50,2026-01-12,
+224,Company 224,Manufacturing,Spain,1-10,2026-03-26,Partner
+225,Company 225,Finance,United Kingdom,201-500,2024-07-06,Outbound Sales
+226,Company 226,Finance,Ireland,1-10,2025-11-14,Referral
+227,Company 227,Retail,France,1-10,2025-02-28,Events
+228,Company 228,Finance,France,51-200,2024-10-29,Events
+229,Company 229,Healthcare,Netherlands,11-50,2024-09-23,Events
+230,Company 230,Education,Germany,1-10,2024-02-22,Referral
+231,Company 231,Healthcare,Spain,11-50,2025-10-25,Website
+232,Company 232,Retail,Netherlands,1-10,2024-09-16,Outbound Sales
+233,Company 233,Logistics,United Kingdom,1-10,2026-09-02,LinkedIn
+234,Company 234,Manufacturing,United Kingdom,201-500,2026-10-28,Referral
+235,Company 235,Healthcare,Netherlands,201-500,2024-03-04,Website
+236,Company 236,Professional Services,Italy,201-500,2024-08-09,LinkedIn
+237,Company 237,Professional Services,United Kingdom,1-10,2025-10-21,Events
+238,Company 238,Retail,United Kingdom,11-50,2025-07-17,Events
+239,Company 239,Manufacturing,Italy,500+,2025-08-26,LinkedIn
+240,Company 240,Logistics,United Kingdom,1-10,2025-03-16,LinkedIn
+241,Company 241,Professional Services,France,201-500,2025-11-25,LinkedIn
+242,Company 242,Logistics,Italy,1-10,2025-10-02,LinkedIn
+243,Company 243,Manufacturing,Netherlands,51-200,2024-11-08,Outbound Sales
+244,Company 244,Professional Services,United Kingdom,1-10,2024-06-23,Website
+245,Company 245,Logistics,United Kingdom,51-200,2024-09-23,Events
+246,Company 246,Healthcare,Spain,1-10,2026-04-21,Partner
+247,Company 247,Logistics,Ireland,51-200,2025-10-01,Partner
+248,Company 248,Technology, Ireland ,11-50,2026-09-14,Referral
+249,Company 249,Technology,Spain,500+,2026-01-22,Website
+250,Company 250,Education,France,201-500,2024-02-23,Events
+251,Company 251,Education,Ireland,11-50,2025-07-13,Outbound Sales
+252,Company 252,Education,Spain,51-200,2024-01-13,Referral
+253,Company 253,Retail,Italy,1-10,2024-10-17,
+254,Company 254,Healthcare,IRELAND,500+,2025-03-16,LinkedIn
+255,Company 255,Logistics,Sweden,51-200,2024-11-18,Partner
+256,Company 256,Education,Spain,500+,2024-06-22,Website
+257,Company 257,Retail,Germany,500+,2024-04-11,Outbound Sales
+258,Company 258,Technology,Netherlands,201-500,2026-05-18,LinkedIn
+259,Company 259,Professional Services,Italy,51-200,2025-03-17,Events
+260,Company 260,Technology,Spain,201-500,2024-08-15,Partner
+261,Company 261,Professional Services,Netherlands,1-10,2025-03-27,LinkedIn
+262,Company 262,Healthcare,Ireland,11-50,2025-09-09,Referral
+263,Company 263,Retail,Netherlands,51-200,2025-11-02,Website
+264,Company 264,Healthcare,Sweden,201-500,2024-12-25,Referral
+265,Company 265,Logistics,France,500+,2025-12-26,Website
+266,Company 266,Logistics,Ireland,201-500,2024-02-08,LinkedIn
+267,Company 267,Technology,Spain,,2026-05-29,Events
+268,Company 268,Logistics,Italy,51-200,2024-08-23,LinkedIn
+269,Company 269,Healthcare,Spain,11-50,2026-07-31,Outbound Sales
+270,Company 270,Manufacturing,United Kingdom,201-500,2024-08-04,Referral
+271,Company 271,Logistics,Italy,500+,2024-06-10,LinkedIn
+272,Company 272,Education,Spain,11-50,2025-11-13,Referral
+273,Company 273,Technology,United Kingdom,500+,2026-11-10,Referral
+274,Company 274,Manufacturing,Spain,11-50,2025-04-28,Website
+275,Company 275,Retail,Netherlands,11-50,2024-12-21,Events
+276,Company 276,Retail,United Kingdom,11-50,2026-10-08,LinkedIn
+277,Company 277,Professional Services,Spain,51-200,2024-11-05,LinkedIn
+278,Company 278,Technology,Sweden,201-500,2025-09-12,Partner
+279,Company 279,Healthcare,Spain,500+,2024-05-31,Partner
+280,Company 280,Professional Services,Sweden,1-10,2024-04-26,Partner
+281,Company 281,Education,United Kingdom,1-10,2026-11-04,LinkedIn
+282,Company 282,Professional Services,Ireland,201-500,2025-01-20,Partner
+283,Company 283,Professional Services,Germany,1-10,2026-07-11,Website
+284,Company 284,Manufacturing,United Kingdom,500+,2024-12-19,Website
+285,Company 285,Finance,Sweden,201-500,2024-11-21,Partner
+286,Company 286,Manufacturing,Netherlands,201-500,2026-04-17,Partner
+287,Company 287,Healthcare,Spain,,2025-11-06,Website
+288,Company 288,Logistics,Netherlands,51-200,2024-11-03,Partner
+289,Company 289,Technology,Germany,51-200,2025-09-27,Outbound Sales
+290,Company 290,Logistics,Germany,500+,2024-06-22,Partner
+291,Company 291,Logistics,Spain,11-50,2024-07-10,Outbound Sales
+292,Company 292,Logistics,Spain,1-10,2026-01-12,Partner
+293,Company 293,Retail,France,,2026-09-22,Referral
+294,Company 294,Finance,Germany,11-50,2024-06-07,Partner
+295,Company 295,Technology,Ireland,51-200,2024-09-25,Events
+296,Company 296,Logistics,Germany,11-50,2025-01-05,Outbound Sales
+297,Company 297,Retail,Sweden,1-10,2026-04-21,Partner
+298,Company 298,Finance,Sweden,500+,2025-08-06,Outbound Sales
+299,Company 299,Professional Services,France,500+,2025-05-04,Partner
+300,Company 300,Professional Services,France,51-200,2026-06-21,LinkedIn
+301,Company 301,Education,Italy,500+,2026-05-07,Referral
+302,Company 302,Finance,Germany,51-200,2024-04-16,Outbound Sales
+303,Company 303,Professional Services,Spain,500+,2024-07-29,Outbound Sales
+304,Company 304,Technology,Netherlands,1-10,2024-11-24,Partner
+305,Company 305,Professional Services,Germany,201-500,2024-07-06,Referral
+306,Company 306,,Spain,1-10,2026-04-29,Website
+307,Company 307,,Spain,11-50,2026-03-01,Website
+308,Company 308,Manufacturing,France,1-10,2025-10-14,Website
+309,Company 309,Manufacturing,Germany,11-50,2024-03-19,Partner
+310,Company 310,Professional Services,Germany,201-500,2026-07-07,Events
+311,Company 311,Healthcare,United Kingdom,1-10,2025-06-08,Referral
+312,Company 312,Retail,Italy,1-10,2025-08-13,Referral
+313,Company 313,Education,United Kingdom,1-10,2025-05-03,LinkedIn
+314,Company 314,Professional Services,United Kingdom,1-10,2026-10-20,Events
+315,Company 315,Healthcare,France,11-50,2025-08-19,LinkedIn
+316,Company 316,Healthcare,Spain,11-50,2026-05-03,Referral
+317,Company 317,Technology,Spain,1-10,2026-11-05,Events
+318,Company 318,Healthcare,Italy,201-500,2024-03-30,Outbound Sales
+319,Company 319,Logistics,Spain,51-200,2024-02-03,Partner
+320,Company 320,Technology,Spain,11-50,2024-07-31,Events
+321,Company 321,Manufacturing,IRELAND,1-10,2025-12-22,Events
+322,Company 322,Manufacturing,Germany,201-500,2026-09-07,Outbound Sales
+323,Company 323,Retail,Germany,1-10,2026-07-26,Website
+324,Company 324,Education,France,1-10,2025-02-12,Website
+325,Company 325,Manufacturing,Netherlands,500+,2026-03-26,Events
+326,Company 326,Professional Services,Netherlands,1-10,2025-01-26,Partner
+327,Company 327,Manufacturing,Ireland,51-200,2025-07-13,Website
+328,Company 328,Manufacturing,Italy,201-500,2026-06-19,LinkedIn
+329,Company 329,Manufacturing,Germany,201-500,2026-10-15,Partner
+330,Company 330,Education,United Kingdom,201-500,2024-06-10,LinkedIn
+331,Company 331,Retail,Netherlands,51-200,2024-07-29,Website
+332,Company 332,Manufacturing,Netherlands,51-200,2026-07-02,Events
+333,Company 333,Logistics,Germany,201-500,2025-12-20,LinkedIn
+334,Company 334,Healthcare,Spain,500+,2026-06-09,Partner
+335,Company 335,Healthcare,United Kingdom,201-500,2026-01-14,Events
+336,Company 336,Retail,Ireland,11-50,2026-06-16,Website
+337,Company 337,Retail,United Kingdom,11-50,2026-01-20,Partner
+338,Company 338,Logistics,Ireland,500+,2024-11-10,Outbound Sales
+339,Company 339,Professional Services,Spain,51-200,2026-06-28,Website
+340,Company 340,Retail,Spain,201-500,2025-10-05,Outbound Sales
+341,Company 341,Education,France,1-10,2024-02-23,Outbound Sales
+342,Company 342,Retail,Sweden,500+,2026-03-03,Events
+343,Company 343,Technology,Netherlands,51-200,2026-07-02,Referral
+344,Company 344,Education,Sweden,11-50,2024-09-08,Referral
+345,Company 345,Technology,Sweden,11-50,2026-06-30,Website
+346,Company 346,Manufacturing,Spain,1-10,2025-08-17,Partner
+347,Company 347,Retail,Germany,51-200,2026-11-07,Referral
+348,Company 348,Technology,France,11-50,2025-04-29,LinkedIn
+349,Company 349,Healthcare,Spain,500+,2026-01-25,LinkedIn
+350,Company 350,Retail,United Kingdom,1-10,2025-09-25,LinkedIn
+351,Company 351,Professional Services,Italy,,2024-05-31,Referral
+352,Company 352,Manufacturing,United Kingdom,201-500,2026-08-12,Outbound Sales
+353,Company 353,Manufacturing,Germany,500+,2025-01-07,Referral
+354,Company 354,Logistics,Ireland,1-10,2026-11-27,Referral
+355,Company 355,Education,Germany,11-50,2025-10-22,Outbound Sales
+356,Company 356,Finance,Spain,500+,2025-08-04,Website
+357,Company 357,Education,France,500+,2025-07-16,Referral
+358,Company 358,Education,United Kingdom,500+,2024-12-11,Events
+359,Company 359,Retail,Germany,500+,2025-11-22,Events
+360,Company 360,Healthcare,Ireland,1-10,2024-04-03,Outbound Sales
+361,Company 361,Education,France,500+,2026-05-03,Events
+362,Company 362,Healthcare,Sweden,500+,2025-08-16,Outbound Sales
+363,Company 363,Education,Sweden,11-50,2026-04-11,Partner
+364,Company 364,Professional Services,United Kingdom,1-10,2024-11-19,LinkedIn
+365,Company 365,Logistics,Sweden,201-500,2025-02-21,Partner
+366,Company 366,Retail,Spain,51-200,2025-12-08,LinkedIn
+367,Company 367,Retail,Spain,500+,2024-08-05,Partner
+368,Company 368,Finance,Sweden,1-10,2025-07-01,LinkedIn
+369,Company 369,Finance,Germany,1-10,2024-04-13,Partner
+370,Company 370,Logistics,ireland,11-50,2024-11-23,Partner
+371,Company 371,Manufacturing,France,11-50,2026-10-17,Events
+372,Company 372,,Sweden,51-200,2026-10-15,Website
+373,Company 373,Technology,Italy,500+,2026-07-25,Referral
+374,Company 374,Finance,Spain,1-10,2024-04-13,Partner
+375,Company 375,Professional Services,Sweden,51-200,2024-01-17,Website
+376,Company 376,Logistics,Germany,51-200,2026-01-19,LinkedIn
+377,Company 377,Manufacturing,Ireland,201-500,2024-04-14,Events
+378,Company 378,Finance,Spain,500+,2025-08-14,Website
+379,Company 379,Logistics,Sweden,500+,2025-07-26,Events
+380,Company 380,Technology,Germany,1-10,2026-03-17,Partner
+381,Company 381,Manufacturing,Spain,11-50,2025-02-11,Events
+382,Company 382,Logistics,Ireland,1-10,2024-03-20,Referral
+383,Company 383,Manufacturing,Sweden,500+,2026-07-24,Referral
+384,Company 384,Retail,Spain,500+,2025-10-14,Referral
+385,Company 385,Logistics,Netherlands,500+,2025-11-19,Events
+386,Company 386,Professional Services,Netherlands,201-500,2024-02-04,Partner
+387,Company 387,Manufacturing,United Kingdom,201-500,2025-09-22,Outbound Sales
+388,Company 388,Healthcare,Sweden,51-200,2025-04-11,Outbound Sales
+389,Company 389,Healthcare,Sweden,11-50,2026-02-17,Referral
+390,Company 390,Finance,Ireland,500+,2024-08-13,Referral
+391,Company 391,Healthcare,Sweden,51-200,2026-05-07,Referral
+392,Company 392,Logistics,France,201-500,2026-10-24,Events
+393,Company 393,Professional Services,Ireland,11-50,2026-11-28,Referral
+394,Company 394,Manufacturing,Sweden,500+,2026-02-10,Partner
+395,Company 395,Retail,Sweden,500+,2025-12-02,Events
+396,Company 396,Manufacturing,Netherlands,500+,2026-09-18,Referral
+397,Company 397,Finance,Netherlands,500+,2025-09-03,Referral
+398,Company 398,Education,Netherlands,11-50,2026-09-28,Partner
+399,Company 399,,Spain,500+,2025-07-14,Partner
+400,Company 400,Technology,Italy,201-500,2025-12-07,Referral
+401,Company 401,Education, Ireland ,51-200,2024-06-10,Partner
+402,Company 402,,Netherlands,201-500,2025-03-14,Referral
+403,Company 403,Education,Netherlands,11-50,2024-08-11,Events
+404,Company 404,Finance,France,1-10,2025-04-07,Outbound Sales
+405,Company 405,Finance,Ireland,1-10,2026-04-26,Partner
+406,Company 406,Professional Services,United Kingdom,11-50,2024-01-11,Events
+407,Company 407,Retail,Italy,201-500,2026-09-04,Outbound Sales
+408,Company 408,Finance,Netherlands,51-200,2025-08-07,Outbound Sales
+409,Company 409,Healthcare,United Kingdom,500+,2025-04-20,Events
+410,Company 410,Healthcare,Germany,201-500,2024-12-26,Website
+411,Company 411,Logistics,Sweden,11-50,2025-08-15,Website
+412,Company 412,Healthcare,Netherlands,500+,2024-08-07,Partner
+413,Company 413,Education,Sweden,500+,2026-10-08,Referral
+414,Company 414,Professional Services,Netherlands,11-50,2024-08-18,Partner
+415,Company 415,Retail,Sweden,51-200,2025-01-16,Website
+416,Company 416,Manufacturing,Netherlands,500+,2025-01-30,Referral
+417,Company 417,Logistics,Italy,500+,2025-11-02,Website
+418,Company 418,Logistics,United Kingdom,11-50,2024-10-14,LinkedIn
+419,Company 419,Manufacturing,France,1-10,2025-06-18,LinkedIn
+420,Company 420,Finance,Sweden,51-200,2025-11-06,Partner
+421,Company 421,Healthcare,Netherlands,51-200,2025-04-28,Website
+422,Company 422,Technology,Sweden,51-200,2024-11-23,LinkedIn
+423,Company 423,Education,United Kingdom,51-200,2026-01-22,Events
+424,Company 424,Finance,France,11-50,2026-09-06,Referral
+425,Company 425,Professional Services,Spain,201-500,2026-08-22,Events
+426,Company 426,Finance,France,500+,2024-06-16,Events
+427,Company 427,Professional Services,Spain,1-10,2024-08-17,Website
+428,Company 428,Finance,Germany,11-50,2025-11-02,Events
+429,Company 429,Professional Services,United Kingdom,11-50,2026-09-28,Website
+430,Company 430,Professional Services,Ireland,201-500,2024-09-27,Events
+431,Company 431,Logistics,Sweden,500+,2024-04-28,Events
+432,Company 432,Professional Services,Netherlands,1-10,2026-03-21,Partner
+433,Company 433,Healthcare,France,500+,2024-05-29,Website
+434,Company 434,Logistics,Spain,1-10,2024-05-03,Website
+435,Company 435,Professional Services,Ireland,51-200,2026-04-17,Referral
+436,Company 436,Retail,Italy,51-200,2026-02-22,LinkedIn
+437,Company 437,Logistics,Italy,1-10,2024-09-29,Outbound Sales
+438,Company 438,Manufacturing,United Kingdom,11-50,2026-03-15,Events
+439,Company 439,Retail,France,1-10,2024-02-16,Partner
+440,Company 440,Professional Services,Italy,500+,2026-02-15,Referral
+441,Company 441,Finance,Sweden,51-200,2024-11-13,Partner
+442,Company 442,Finance,United Kingdom,1-10,2026-05-08,Events
+443,Company 443,,France,11-50,2024-05-17,Website
+444,Company 444,Healthcare,Sweden,500+,2024-04-09,Referral
+445,Company 445,Healthcare,Italy,201-500,2025-04-24,Events
+446,Company 446,Finance,Ireland,11-50,2026-10-28,Partner
+447,Company 447,Finance,Spain,500+,2025-10-18,Referral
+448,Company 448,Education,Germany,500+,2025-03-28,LinkedIn
+449,Company 449,Education,Netherlands,1-10,2024-12-24,Outbound Sales
+450,Company 450,Logistics,Sweden,1-10,2025-12-06,Outbound Sales
+451,Company 451,Logistics,Spain,201-500,2026-04-16,Referral
+452,Company 452,Education,Italy,11-50,2026-08-27,Referral
+453,Company 453,Finance,Netherlands,11-50,2026-08-06,Website
+454,Company 454,Logistics,Italy,500+,2024-10-01,LinkedIn
+455,Company 455,Finance,Netherlands,11-50,2025-11-07,Outbound Sales
+456,Company 456,Technology,Sweden,51-200,2024-07-08,Events
+457,Company 457,Finance,Ireland,51-200,2026-02-11,Outbound Sales
+458,Company 458,Healthcare,United Kingdom,11-50,2025-03-20,LinkedIn
+459,Company 459,Finance,Spain,51-200,2024-02-01,Referral
+460,Company 460,Finance,United Kingdom,201-500,2025-05-11,Outbound Sales
+461,Company 461,Finance,Italy,11-50,2025-10-20,Partner
+462,Company 462,,Sweden,500+,2026-01-05,Partner
+463,Company 463,Education,Spain,500+,2026-10-15,LinkedIn
+464,Company 464,Technology,Sweden,,2025-02-20,Partner
+465,Company 465,Manufacturing,Italy,1-10,2025-03-29,Outbound Sales
+466,Company 466,Retail,Ireland,51-200,2026-05-05,Partner
+467,Company 467,Retail,France,51-200,2025-04-16,LinkedIn
+468,Company 468,Finance,Sweden,500+,2025-11-22,Partner
+469,Company 469,Professional Services,Sweden,201-500,2024-12-10,Outbound Sales
+470,Company 470,Manufacturing,Germany,11-50,2026-09-27,Referral
+471,Company 471,Healthcare,Ireland,1-10,2024-04-09,Website
+472,Company 472,Logistics,Germany,11-50,2024-05-19,Outbound Sales
+473,Company 473,Retail,Ireland,11-50,2026-11-01,LinkedIn
+474,Company 474,Manufacturing,Ireland,500+,2026-09-16,Outbound Sales
+475,Company 475,Professional Services,Ireland,1-10,2026-04-22,Website
+476,Company 476,Healthcare,Netherlands,500+,2025-08-10,Website
+477,Company 477,Logistics,Germany,1-10,2024-07-16,Events
+478,Company 478,Retail,France,11-50,2025-05-31,Partner
+479,Company 479,Education,Italy,1-10,2026-02-03,LinkedIn
+480,Company 480,Professional Services,France,11-50,2025-09-06,Outbound Sales
+481,Company 481,Technology,Ireland,1-10,2026-04-10,LinkedIn
+482,Company 482,Logistics,Sweden,1-10,2024-01-20,Outbound Sales
+483,Company 483,Retail,United Kingdom,201-500,2026-06-07,Outbound Sales
+484,Company 484,Manufacturing,ireland,500+,2024-03-28,Referral
+485,Company 485,Finance,Sweden,51-200,2024-04-05,Website
+486,Company 486,Education,Ireland,11-50,2025-10-06,Website
+487,Company 487,Finance,Germany,201-500,2024-06-06,Partner
+488,Company 488,Retail,France,500+,2026-03-07,Outbound Sales
+489,Company 489,Manufacturing,Italy,11-50,2024-06-09,Events
+490,Company 490,Manufacturing,Ireland,1-10,2026-06-14,Referral
+491,Company 491,Technology,Spain,500+,2026-03-23,Partner
+492,Company 492,Healthcare,Netherlands,201-500,2026-10-01,Referral
+493,Company 493,Manufacturing,Italy,201-500,2025-01-15,Outbound Sales
+494,Company 494,Logistics,United Kingdom,500+,2025-08-27,Referral
+495,Company 495,Technology,United Kingdom,51-200,2024-11-11,LinkedIn
+496,Company 496,Retail,Italy,51-200,2026-01-08,Website
+497,Company 497,Technology,Ireland,51-200,2026-06-29,Partner
+498,Company 498,Education,United Kingdom,11-50,2024-06-27,Referral
+499,Company 499,Logistics,Sweden,500+,2026-11-15,LinkedIn
+500,Company 500,Technology,Ireland,1-10,2025-12-25,Events
+431,Company 431,Logistics,Sweden,500+,2024-04-28,Events
+318,Company 318,Healthcare,Italy,201-500,2024-03-30,Outbound Sales
+195,Company 195,Healthcare,Spain,,2025-08-23,Partner
+412,Company 412,Healthcare,Netherlands,500+,2024-08-07,Partner
+442,Company 442,Finance,United Kingdom,1-10,2026-05-08,Events
